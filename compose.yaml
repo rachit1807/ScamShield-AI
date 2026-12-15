@@ -1,0 +1,28 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: scamshield
+      POSTGRES_USER: scamshield
+      POSTGRES_PASSWORD: ${COMPOSE_DB_PASSWORD:?Set COMPOSE_DB_PASSWORD for the local stack}
+    volumes:
+      - database:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "scamshield", "-d", "scamshield"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      DATABASE_URL: postgresql+psycopg://scamshield:${COMPOSE_DB_PASSWORD:?Set COMPOSE_DB_PASSWORD for the local stack}@db:5432/scamshield
+    ports:
+      - "127.0.0.1:8000:10000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  database:

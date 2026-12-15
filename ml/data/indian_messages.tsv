@@ -1,0 +1,211 @@
+label	category	text	source
+1	Phishing	Your DigiLocker session expired. Sign in through the form to restore access.	handwritten
+1	Phishing	We detected a login abroad. Confirm your mailbox password to cancel it.	handwritten
+1	Phishing	College portal migration requires you to enter your current credentials again.	handwritten
+1	Phishing	A shared Aadhaar document is waiting behind this login page.	handwritten
+1	Phishing	Verify your railway account password using this secure form.	handwritten
+1	Phishing	Your email storage is full. Submit your credentials for extra space.	handwritten
+1	Phishing	अपना ईमेल पासवर्ड भेजें, तभी नया इनबॉक्स चालू होगा।	handwritten
+1	Phishing	Update your PAN portal email by signing in using the attached form.	handwritten
+1	Phishing	A new device accessed your account. Confirm your login details immediately.	handwritten
+1	Phishing	Your cloud photos are locked until you verify your password.	handwritten
+1	Phishing	Service desk: re-enter your username and password to keep your account.	handwritten
+1	Phishing	Aapka mail suspended hai. Password submit karo to reactivate.	handwritten
+1	Fake KYC / bank	SBI account blocked today. Update KYC and send your OTP now.	handwritten
+1	Fake KYC / bank	HDFC video KYC agent needs your debit card PIN on call.	handwritten
+1	Fake KYC / bank	ICICI customers must submit Aadhaar and account password to avoid suspension.	handwritten
+1	Fake KYC / bank	Your bank profile expired. Verify KYC at https://sbi-kyc-update.example.invalid.	handwritten
+1	Fake KYC / bank	खाता बंद होगा। केवाईसी के लिए अपना ओटीपी भेजें।	handwritten
+1	Fake KYC / bank	Bank officer here: text your CVV to renew your savings account.	handwritten
+1	Fake KYC / bank	Your passbook is on hold until we get the code sent by the bank.	handwritten
+1	Fake KYC / bank	Share your PIN with the KYC desk to unlock mobile banking.	handwritten
+1	Fake KYC / bank	Last day for re-KYC. Submit customer ID and net banking password.	handwritten
+1	Fake KYC / bank	Punjab bank update: forward the one-time code to continue using your card.	handwritten
+1	Fake KYC / bank	Kotak compliance needs your Aadhaar scan and card PIN in this chat.	handwritten
+1	Fake KYC / bank	KYC pending hai. OTP batao warna account freeze.	handwritten
+1	UPI / payment request	Approve the UPI collect request and enter your UPI PIN to receive your refund.	handwritten
+1	UPI / payment request	Scan this QR to receive Rs 3500 for your old sofa.	handwritten
+1	UPI / payment request	Paytm cashback will arrive once you authorise the collect request.	handwritten
+1	UPI / payment request	Buyer here: scan my QR and enter PIN, payment will come instantly.	handwritten
+1	UPI / payment request	पैसे पाने के लिए क्यूआर स्कैन करें और पिन डालें।	handwritten
+1	UPI / payment request	The landlord has sent money. Approve the debit request to get it.	handwritten
+1	UPI / payment request	Send a test transfer of ₹500 and we will refund double.	handwritten
+1	UPI / payment request	PhonePe refund pending. Accept the payment request to get the balance.	handwritten
+1	UPI / payment request	You must enter your UPI PIN in chat for our reversal process.	handwritten
+1	UPI / payment request	Flipkart return agent wants you to scan the payment QR to get credit.	handwritten
+1	UPI / payment request	Accept the UPI collect now to receive the society maintenance rebate.	handwritten
+1	UPI / payment request	Paise lene ke liye pehle UPI PIN enter karo.	handwritten
+1	Lottery / prize	You won a lottery! Pay a processing fee to claim your prize.	handwritten
+1	Lottery / prize	Your mobile number was selected for a free scooter. Send a release fee.	handwritten
+1	Lottery / prize	Claim your lucky draw iPhone after paying Rs 799 for delivery.	handwritten
+1	Lottery / prize	Congratulations, KBC selected you. Send a tax deposit to release the prize.	handwritten
+1	Lottery / prize	आपने लॉटरी जीती है। इनाम के लिए शुल्क दें।	handwritten
+1	Lottery / prize	Your scratch card reveals ₹50,000. Transfer a small verification amount first.	handwritten
+1	Lottery / prize	Festival giveaway winner: deposit the handling charge within one hour.	handwritten
+1	Lottery / prize	You won a television in the ration card draw. Pay the dispatch fee now.	handwritten
+1	Lottery / prize	Pay the courier fee to claim your free laptop prize.	handwritten
+1	Lottery / prize	This is the final call to redeem your jackpot. Send your bank details.	handwritten
+1	Lottery / prize	You have been picked for our cashback raffle. Share the code we sent you.	handwritten
+1	Lottery / prize	Lucky draw jeet gaye. Processing fee bhejo.	handwritten
+1	Fake job offer	You are hired without an interview. Pay a registration fee to activate your offer.	handwritten
+1	Fake job offer	Earn ₹5000 daily reviewing hotels. Recharge the task wallet first.	handwritten
+1	Fake job offer	Airport job confirmed. Send payment for uniforms before the interview.	handwritten
+1	Fake job offer	Work from home offer: deposit Rs 2500 to unlock your first assignment.	handwritten
+1	Fake job offer	नौकरी पक्की है, पहले पंजीकरण शुल्क भेजें।	handwritten
+1	Fake job offer	Recruiter needs a refundable interview fee by tonight.	handwritten
+1	Fake job offer	Like videos for easy income. Upgrade to a paid task to withdraw earnings.	handwritten
+1	Fake job offer	Your appointment letter is ready. Send a document verification deposit.	handwritten
+1	Fake job offer	Join the typing job by paying for our compulsory starter kit.	handwritten
+1	Fake job offer	You qualified for a railways vacancy. Deposit your seat fee in our personal account.	handwritten
+1	Fake job offer	HR selected your profile. Pay for background verification using UPI.	handwritten
+1	Fake job offer	Job offer confirm hai. Training fee abhi bhejo.	handwritten
+1	Courier / customs	Your India Post parcel is held. Pay a customs fee to release it.	handwritten
+1	Courier / customs	We could not deliver your package. Enter your card details for redelivery.	handwritten
+1	Courier / customs	Customs found illegal items in your parcel. Send money to close the case.	handwritten
+1	Courier / customs	A parcel in your name is with police. Join a video call immediately.	handwritten
+1	Courier / customs	पार्सल रुका है। कस्टम शुल्क अभी भेजें।	handwritten
+1	Courier / customs	Delivery failed due to PIN code. Pay ₹25 on our form to reschedule.	handwritten
+1	Courier / customs	FedEx clearance requires the code from your bank.	handwritten
+1	Courier / customs	Courier notice: settle your outstanding import duty by UPI.	handwritten
+1	Courier / customs	Customs officer: pay a penalty today or your parcel will be seized.	handwritten
+1	Courier / customs	Your package will be returned unless you pay the address correction fee.	handwritten
+1	Courier / customs	India Post needs a refundable redelivery charge before dispatch.	handwritten
+1	Courier / customs	Parcel release karna hai to clearance fee bhejo.	handwritten
+1	Electricity / utility bill	Your electricity will be disconnected tonight. Pay the bill on this link now.	handwritten
+1	Electricity / utility bill	The power board missed your last payment. Send a transfer to this UPI ID.	handwritten
+1	Electricity / utility bill	Electricity bill verification requires your bank OTP.	handwritten
+1	Electricity / utility bill	Meter department: pay a reactivation charge within 30 minutes.	handwritten
+1	Electricity / utility bill	बिजली आज कट जाएगी। तुरंत भुगतान करें।	handwritten
+1	Electricity / utility bill	Gas service stops today unless you pay through the agent's personal account.	handwritten
+1	Electricity / utility bill	Water bill is overdue. Call this WhatsApp number to avoid disconnection.	handwritten
+1	Electricity / utility bill	Power meter update: install a remote access app and share the code.	handwritten
+1	Electricity / utility bill	Your utility subsidy will be frozen unless you send a form fee.	handwritten
+1	Electricity / utility bill	Last reminder to pay the arrears to our private UPI handle.	handwritten
+1	Electricity / utility bill	Electricity inspector needs a deposit to prevent meter removal.	handwritten
+1	Electricity / utility bill	Bijli kat jayegi. Meter penalty abhi pay karo.	handwritten
+1	Loan app threat	Repay the loan now or we will send edited photos to your contacts.	handwritten
+1	Loan app threat	Our recovery agent will shame your family unless you pay today.	handwritten
+1	Loan app threat	You owe a loan processing fee. Send it to stop calls to your employer.	handwritten
+1	Loan app threat	Repayment due now. We already copied your contact list.	handwritten
+1	Loan app threat	कर्ज अभी चुकाएं वरना आपके संपर्कों को फोटो भेजेंगे।	handwritten
+1	Loan app threat	A recovery officer threatens to publish your documents unless you transfer today.	handwritten
+1	Loan app threat	Loan settlement agent needs your OTP to cancel the penalty.	handwritten
+1	Loan app threat	We will call your family until you transfer the overdue amount to this wallet.	handwritten
+1	Loan app threat	Pay within an hour or your loan app will post your pictures.	handwritten
+1	Loan app threat	Your instant loan is approved. Pay an upfront fee to release the funds.	handwritten
+1	Loan app threat	Loan recovery desk: pay our personal account or we will message your colleagues.	handwritten
+1	Loan app threat	Loan abhi chukao warna contacts ko photo bhejenge.	handwritten
+1	Tech support	Your computer is infected. Install AnyDesk and share the access code.	handwritten
+1	Tech support	Bank tech support asks you to install TeamViewer to fix your UPI.	handwritten
+1	Tech support	Microsoft support here. Keep the call open and allow remote access now.	handwritten
+1	Tech support	An antivirus alert says to call an agent and pay for unlocking your laptop.	handwritten
+1	Tech support	रिमोट एक्सेस ऐप लगाएं और स्क्रीन शेयर करें।	handwritten
+1	Tech support	Your wallet is locked. Show your screen to our support specialist.	handwritten
+1	Tech support	IT helpdesk: share the remote control code before we close your ticket.	handwritten
+1	Tech support	We detected a virus. Give us remote access and we will remove it.	handwritten
+1	Tech support	Install the support APK to fix your mobile banking application.	handwritten
+1	Tech support	Customer care: turn on screen sharing and open your bank app.	handwritten
+1	Tech support	Your SIM needs repair. Install this app and give accessibility permission.	handwritten
+1	Tech support	Screen share karo aur banking app kholo.	handwritten
+1	Romance / investment	My friend runs a fund promising guaranteed returns. Send your first deposit.	handwritten
+1	Romance / investment	I love you but I am stuck abroad. Send money for my emergency.	handwritten
+1	Romance / investment	Join my crypto investment group for a guaranteed daily profit.	handwritten
+1	Romance / investment	Our broker will double your capital in a week. Deposit now.	handwritten
+1	Romance / investment	गारंटीड मुनाफे के लिए अभी निवेश करें।	handwritten
+1	Romance / investment	You can withdraw your investment after paying a release tax to my UPI.	handwritten
+1	Romance / investment	My embassy visit requires money before we can finally meet.	handwritten
+1	Romance / investment	Send a deposit to unlock this private Telegram stock tip group.	handwritten
+1	Romance / investment	I am in hospital, please keep this secret and transfer the money.	handwritten
+1	Romance / investment	This trading dashboard shows a profit. Pay a commission to withdraw it.	handwritten
+1	Romance / investment	We have never met, but I need a bridge loan to visit you.	handwritten
+1	Romance / investment	Guaranteed profit milega, crypto deposit abhi karo.	handwritten
+1	Other	Police case against you. Stay on video and transfer a security deposit.	handwritten
+1	Other	Someone is using your Aadhaar. Pay a penalty to avoid arrest.	handwritten
+1	Other	Court notice: move your savings to our safe account for verification.	handwritten
+1	Other	Your SIM will be deactivated unless you pay an inspection fee today.	handwritten
+1	Other	गिरफ्तारी से बचने के लिए अभी पैसे भेजें।	handwritten
+1	Other	Your subsidy application requires an activation fee in a personal account.	handwritten
+1	Other	School office: send the new admission fee to this private wallet.	handwritten
+1	Other	Your ration card is suspended. Submit a reinstatement deposit.	handwritten
+1	Other	We are collecting flood donations. Transfer immediately to this personal handle.	handwritten
+1	Other	A legal officer says you must not tell anyone and must send money now.	handwritten
+1	Other	Your vehicle challan can be cleared by installing our payment APK.	handwritten
+1	Other	Digital arrest notice hai. Deposit bhejo warna arrest.	handwritten
+0	Safe	Your sign-in code is 123456. Do not share it with anyone.	handwritten
+0	Safe	Your electricity payment was received. Receipt is in your customer account.	handwritten
+0	Safe	We will meet at the canteen after the lecture.	handwritten
+0	Safe	Your grocery order is ready for pickup at the counter.	handwritten
+0	Safe	Reminder: your appointment is on Tuesday at 11 AM.	handwritten
+0	Safe	SBI reminder: Never disclose your PIN or OTP to anyone.	handwritten
+0	Safe	Lunch is ready. Come home when you finish class.	handwritten
+0	Safe	Your India Post parcel has been delivered to your address.	handwritten
+0	Safe	Team meeting moved to the library at 4 PM.	handwritten
+0	Safe	आज शाम छह बजे घर आ जाना।	handwritten
+0	Safe	Please bring a notebook for the physics practical.	handwritten
+0	Safe	Your train reservation has been confirmed for next Saturday.	handwritten
+0	Safe	We received your library renewal request.	handwritten
+0	Safe	Use your usual banking app to view the monthly statement.	handwritten
+0	Safe	The annual sports day starts at 9 AM.	handwritten
+0	Safe	Your refund has been credited to the original payment method.	handwritten
+0	Safe	Your exam timetable is available on the campus notice board.	handwritten
+0	Safe	परीक्षा का समय सुबह दस बजे है।	handwritten
+0	Safe	Your water bill receipt is available in your official account.	handwritten
+0	Safe	Thanks for returning the umbrella yesterday.	handwritten
+0	Safe	The shop closes at seven during the festival.	handwritten
+0	Safe	Please check the group calendar for next week's workshop.	handwritten
+0	Safe	Your food order will arrive at the gate in ten minutes.	handwritten
+0	Safe	Your bank will never ask you to share your OTP over a call.	handwritten
+0	Safe	Aaj chai ke liye milte hain.	handwritten
+0	Safe	Your package is out for delivery. Track it in the original shopping app.	handwritten
+0	Safe	Electricity maintenance is scheduled for Sunday morning.	handwritten
+0	Safe	Your interview is on Thursday. There is no fee.	handwritten
+0	Safe	Your photo is ready at the studio.	handwritten
+0	Safe	Our team has approved your leave for Friday.	handwritten
+1	Phishing	An email says university exam results require entering your sign-in password on a form.	handwritten
+1	Phishing	Your work mailbox will close this evening unless you re-enter your credentials in the attached form.	handwritten
+1	Fake KYC / bank	Axis fraud desk says card access will stop unless you forward the OTP for KYC verification.	handwritten
+1	Fake KYC / bank	पेंशन जारी रखने के लिए अभी बैंक का ओटीपी साझा करें, खाते की केवाईसी बाकी है।	handwritten
+1	UPI / payment request	The customer says your UPI PIN must be typed before their furniture payment can reach you.	handwritten
+1	UPI / payment request	Refund receive karne ke liye collect request approve karo aur UPI PIN dalo.	handwritten
+1	Lottery / prize	Your Diwali prize is reserved. Send an advance GST payment to release it.	handwritten
+1	Lottery / prize	हमारे लकी ड्रॉ का इनाम पाने के लिए अभी कूरियर शुल्क दें।	handwritten
+1	Fake job offer	An agency claims a data entry job is confirmed if you send a security deposit before training.	handwritten
+1	Fake job offer	नौकरी का ऑफर आ गया है, इंटरव्यू स्लॉट के लिए पहले शुल्क दें।	handwritten
+1	Courier / customs	Parcel agent needs an address correction payment today or the shipment goes to customs.	handwritten
+1	Courier / customs	कूरियर दोबारा भेजने के लिए भुगतान करें और कार्ड का ओटीपी बताएं।	handwritten
+1	Electricity / utility bill	A meter agent says your power will be disconnected unless you pay a reactivation fee tonight.	handwritten
+1	Electricity / utility bill	पानी का कनेक्शन काटने की धमकी देकर एक निजी खाते में भुगतान मांगा गया।	handwritten
+1	Loan app threat	Recovery officer warns your colleagues will see loan details unless you transfer money today.	handwritten
+1	Loan app threat	Loan agent keh raha hai abhi payment karo warna office mein call karenge.	handwritten
+1	Tech support	The helpdesk wants you to install a screen sharing app and read your security code aloud.	handwritten
+1	Tech support	Customer care bol raha hai phone ka remote access do aur bank app chalao.	handwritten
+1	Romance / investment	A Telegram adviser promises guaranteed profit if you deposit into an account by midnight.	handwritten
+1	Romance / investment	एक ऑनलाइन परिचित मिलने आने के लिए निजी खाते में तुरंत पैसे मांग रहा है।	handwritten
+1	Other	A supposed police officer says to keep the call secret and transfer a deposit to avoid arrest.	handwritten
+1	Other	आपका सिम बंद करने की चेतावनी है। नंबर बचाने के लिए अभी शुल्क भेजें।	handwritten
+0	Safe	Your bank has opened its annual KYC verification window. Check the status inside your usual app.	handwritten
+0	Safe	Reminder from the bank: the branch can update KYC without requesting an OTP by phone.	handwritten
+0	Safe	Your statement shows a payment to the electricity board yesterday.	handwritten
+0	Safe	You paid ₹799 for your online order. The invoice is in the original app.	handwritten
+0	Safe	The power board has scheduled maintenance tonight. Expected restoration time is 10 PM.	handwritten
+0	Safe	No charge is required for your rescheduled interview. Bring a copy of your CV.	handwritten
+0	Safe	Your deposit appeared in the statement for the account ending 4321.	handwritten
+0	Safe	Please review the company travel policy during the afternoon meeting.	handwritten
+0	Safe	Your registration is confirmed. Check the university calendar for room details.	handwritten
+0	Safe	We closed your previous support ticket. If needed, reopen it from your official account.	handwritten
+0	Safe	An OTP was generated for your own login. If this was unexpected, check your official banking app.	handwritten
+0	Safe	Your library account password was changed from your registered device.	handwritten
+0	Safe	The parcel you returned arrived at the seller's warehouse.	handwritten
+0	Safe	Your delivery is delayed because the courier route is closed this morning.	handwritten
+0	Safe	Your public transport pass expires next Monday. Renew it at the station if you still need it.	handwritten
+0	Safe	The tax portal shows that your filed return was received.	handwritten
+0	Safe	आपका बिजली बिल जमा हो गया है। रसीद ऐप में उपलब्ध है।	handwritten
+0	Safe	अपना ओटीपी किसी को न बताएं। यह केवल आपके लॉगिन के लिए है।	handwritten
+0	Safe	कूरियर शाम तक पहुंचेगा। आदेश की जानकारी मूल ऐप में देखें।	handwritten
+0	Safe	बैंक शाखा शनिवार को दस बजे खुलेगी।	handwritten
+0	Safe	Interview ka time kal subah 11 baje hai. Koi fee nahi hai.	handwritten
+0	Safe	Aapka refund original payment method par credit ho gaya.	handwritten
+0	Safe	The maintenance window has ended. Login should work normally now.	handwritten
+0	Safe	Your loan statement is available. The scheduled debit will use your existing mandate.	handwritten
+0	Safe	We cannot offer guaranteed returns. Review the investment disclosure before deciding.	handwritten
+0	Safe	You can collect your quiz prize from the school office. There is no processing fee.	handwritten

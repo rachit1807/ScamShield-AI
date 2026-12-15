@@ -1,0 +1,15 @@
+.env
+.env.local
+.venv/
+__pycache__/
+.pytest_cache/
+*.db
+*.db-shm
+*.db-wal
+node_modules/
+dist/
+.vercel/
+.DS_Store
+ml/data/merged.tsv
+ml/data/external/
+ml/distilbert-output/

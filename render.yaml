@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: scamshield-ai-api
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: scamshield-ai-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGINS
+        sync: false
+      - key: OCR_LANGUAGES
+        value: eng+hin
+
+databases:
+  - name: scamshield-ai-db
+    plan: free
+    region: singapore
+    ipAllowList: []

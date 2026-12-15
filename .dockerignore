@@ -1,0 +1,12 @@
+**
+!backend/Dockerfile
+!backend/
+!backend/requirements.txt
+!backend/app/
+!backend/app/**
+!ml/
+!ml/artifacts/
+!ml/artifacts/model.joblib
+**/__pycache__
+**/*.pyc
+**/.DS_Store

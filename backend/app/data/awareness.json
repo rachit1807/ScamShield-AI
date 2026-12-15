@@ -1,0 +1,182 @@
+{
+  "library": [
+    {
+      "category": "Phishing",
+      "method": "A sender creates a fake sign-in or verification flow to capture credentials.",
+      "example": "A message claims your cloud photos will be locked unless you sign in through its form.",
+      "signs": [
+        "Unexpected sign-in request",
+        "different domain",
+        "pressure to act"
+      ],
+      "action": "Open the service yourself and review recent account activity."
+    },
+    {
+      "category": "Fake KYC / bank",
+      "method": "A caller or message poses as a bank and asks for private data to renew KYC.",
+      "example": "An apparent SBI notice asks for an OTP to avoid an account freeze.",
+      "signs": [
+        "OTP request",
+        "account freeze threat",
+        "unofficial link"
+      ],
+      "action": "Call the number on your bank card or use the official banking app."
+    },
+    {
+      "category": "UPI / payment request",
+      "method": "A fraudster makes a debit look like money coming in.",
+      "example": "A second-hand buyer asks you to approve a collect request to get paid.",
+      "signs": [
+        "Collect request",
+        "QR code",
+        "PIN to receive money"
+      ],
+      "action": "Check the payment direction and decline unfamiliar requests."
+    },
+    {
+      "category": "Lottery / prize",
+      "method": "A prize is used to lure victims into advance payments.",
+      "example": "A message claiming to be a KBC prize announcement asks for processing fees.",
+      "signs": [
+        "Unexpected prize",
+        "upfront charge",
+        "personal wallet"
+      ],
+      "action": "Verify through the official organiser. Keep bank details private."
+    },
+    {
+      "category": "Fake job offer",
+      "method": "A fake recruiter requests money for hiring, training or withdrawals.",
+      "example": "A task-based job asks for a wallet recharge before you can withdraw earnings.",
+      "signs": [
+        "No interview",
+        "advance fee",
+        "guaranteed earnings"
+      ],
+      "action": "Check the vacancy on the employer’s careers site."
+    },
+    {
+      "category": "Courier / customs",
+      "method": "A package or police story creates pressure to pay or reveal details.",
+      "example": "A parcel text asks for a small redelivery fee through an unfamiliar form.",
+      "signs": [
+        "Unexpected parcel",
+        "redelivery fee",
+        "police threat"
+      ],
+      "action": "Check the original order and official tracking number."
+    },
+    {
+      "category": "Electricity / utility bill",
+      "method": "A message threatens immediate disconnection to force payment.",
+      "example": "An SMS says power will be cut tonight unless you pay a private UPI ID.",
+      "signs": [
+        "Same-day deadline",
+        "personal UPI",
+        "unknown caller"
+      ],
+      "action": "Check the utility’s official portal using your consumer number."
+    },
+    {
+      "category": "Loan app threat",
+      "method": "A recovery scam uses threats, harassment or contact-list exposure.",
+      "example": "A sender threatens to send edited photos to your contacts unless you transfer money.",
+      "signs": [
+        "Harassment",
+        "personal payment ID",
+        "threats to contacts"
+      ],
+      "action": "Keep evidence and contact the lender through its verified grievance channel."
+    },
+    {
+      "category": "Tech support",
+      "method": "Someone claims a device or account has a problem and seeks remote access.",
+      "example": "A fake support representative asks you to install AnyDesk and share the code.",
+      "signs": [
+        "Remote access",
+        "screen sharing",
+        "unrequested help"
+      ],
+      "action": "End the call and contact the service through its official support channel."
+    },
+    {
+      "category": "Romance / investment",
+      "method": "Confidence or affection is used to solicit money or promote fake investing.",
+      "example": "A new online contact promotes a trading app with guaranteed returns and a withdrawal fee.",
+      "signs": [
+        "Guaranteed returns",
+        "secrecy",
+        "pressure to transfer"
+      ],
+      "action": "Verify the firm independently and keep your money and banking details private."
+    },
+    {
+      "category": "Other",
+      "method": "An attacker uses another pretext to pressure you into action.",
+      "example": "A caller claiming to be police demands a deposit to prevent a digital arrest.",
+      "signs": [
+        "Threat of arrest",
+        "secrecy",
+        "transfer to a safe account"
+      ],
+      "action": "End contact, preserve evidence and independently verify the claim."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "prompt": "A buyer asks you to enter your UPI PIN to receive payment.",
+      "choices": [
+        "Approve the request",
+        "Decline and check your payment app",
+        "Send the PIN in chat"
+      ],
+      "answer": 1,
+      "explanation": "A UPI PIN authorises a payment. Check the direction of the transaction."
+    },
+    {
+      "id": 2,
+      "prompt": "A message says your bank account will close unless you send an OTP.",
+      "choices": [
+        "Call your bank using its official number",
+        "Reply with the OTP",
+        "Tap the message link"
+      ],
+      "answer": 0,
+      "explanation": "Verify account issues through the real bank and keep your OTP private."
+    },
+    {
+      "id": 3,
+      "prompt": "You get a prize message asking for an advance tax.",
+      "choices": [
+        "Pay the tax",
+        "Forward the message",
+        "Verify the prize with the organiser"
+      ],
+      "answer": 2,
+      "explanation": "Unexpected prizes that require a transfer are a common scam pattern."
+    },
+    {
+      "id": 4,
+      "prompt": "A courier message asks for 25 rupees to change your address.",
+      "choices": [
+        "Use tracking from your original order",
+        "Enter card details in the message",
+        "Install the courier APK"
+      ],
+      "answer": 0,
+      "explanation": "Use a known tracking channel and avoid payment forms from unexpected messages."
+    },
+    {
+      "id": 5,
+      "prompt": "A support caller asks you to install a remote control app.",
+      "choices": [
+        "Share your screen",
+        "End the call and contact official support",
+        "Give them the device code"
+      ],
+      "answer": 1,
+      "explanation": "Remote access can expose messages, passwords and payment apps."
+    }
+  ]
+}
